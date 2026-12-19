@@ -13,8 +13,11 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+<img width="663" height="347" alt="image" src="https://github.com/user-attachments/assets/e9e7d32e-6d41-4962-b946-4591c2b06334" />
 
-## Output
+
+## Output <img width="455" height="137" alt="image" src="https://github.com/user-attachments/assets/31276ad1-736c-4891-84c8-5fa78557bf50" />
+
 
 ## Result
+Reversing "google" via [::-1] yields "elgoog". Because "google" != "elgoog", the program concludes that "google" is not a palindrome.
